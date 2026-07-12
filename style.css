@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.stopwatch-container{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:350px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+#timeDisplay{
+    font-size:45px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.controls button{
+    padding:10px 18px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+#startBtn{background:green;}
+#stopBtn{background:red;}
+#resetBtn{background:gray;}
+#lapBtn{background:dodgerblue;}
+
+#lapList{
+    margin-top:20px;
+    text-align:left;
+}
+
+#lapList h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+#lapList p{
+    text-align:center;
+    color:#666;
+}
